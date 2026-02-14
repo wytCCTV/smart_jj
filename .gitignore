@@ -1,0 +1,25 @@
+# 忽略 Keil/STM32 编译产生的垃圾
+*.o
+*.d
+*.crf
+*.dep
+*.axf
+*.htm
+*.lnp
+*.sct
+*.map
+*.lst
+Objects/
+Listings/
+
+# 忽略大文件资料
+*.zip
+*.rar
+*.7z
+*.pdf
+*.doc
+*.docx
+
+# 忽略 Python 缓存
+__pycache__/
+*.pyc
